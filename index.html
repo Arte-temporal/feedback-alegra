@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Feedback Alegra</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1> Feedback Alegra</h1>
+
+<p>Ayúdanos a mejorar nuestros productos.</p>
+
+<form id="feedbackForm">
+
+<div class="campo">
+
+<label>Nombre (Opcional)</label>
+
+<input
+type="text"
+id="nombre"
+placeholder="Escribe tu nombre">
+
+</div>
+
+<div class="campo">
+
+<label>Producto</label>
+
+<select id="producto" required>
+
+<option value="">Seleccione un producto</option>
+
+<option>Alegra POS</option>
+
+<option>Alegra Contabilidad</option>
+
+<option>Alegra Nómina</option>
+
+</select>
+
+</div>
+
+<div class="campo">
+
+<label>Comentario</label>
+
+<textarea
+id="comentario"
+rows="6"
+required
+placeholder="Cuéntanos tu experiencia..."></textarea>
+
+</div>
+
+<button>
+
+Enviar Feedback
+
+</button>
+
+</form>
+
+<div id="mensaje"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
